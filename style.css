@@ -1,0 +1,31 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+.navbar {
+    display: grid;
+    justify-content: center;
+    background-color: blueviolet(30,57,193);
+    padding-bottom: 30px;
+    padding-top:30px;
+}
+
+.title {
+    color:black
+}
+
+button {
+    padding: 15px;
+    border-radius: 15px;
+}
+.contant {
+    padding: 30px;
+    text-align: center;
+}
+
+.title3 {
+    font-size: 30px;
+    color:black(12, 25, 127);
+}
+
